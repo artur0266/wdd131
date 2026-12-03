@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação do Produto - WDD 131</title>
+    <meta name="description" content="Formulário de avaliação de produtos para a disciplina WDD 131.">
+    <meta name="author" content="Artur Cesar de França">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <script src="scripts/formulario.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Avaliação do Produto</h1>
+    </header>
+
+    <main>
+        <form method="get" action="avaliacao.html" class="wf1">
+            <!-- Nome do Produto -->
+            <div class="form-group">
+                <label for="produto">Nome do Produto <span class="req">*</span></label>
+                <select id="produto" name="produto" required>
+                    <option value="" disabled selected>Selecione um Produto...</option>
+                </select>
+            </div>
+
+            <!-- Classificação Geral -->
+            <fieldset class="form-group rating-group">
+                <legend>Classificação Geral <span class="req">*</span></legend>
+                <div class="stars-container">
+                    <div class="star-item">
+                        <label for="estrela1">&star;</label>
+                        <input type="radio" id="estrela1" name="classificacao" value="1" required>
+                    </div>
+                    <div class="star-item">
+                        <label for="estrela2">&star;&star;</label>
+                        <input type="radio" id="estrela2" name="classificacao" value="2" required>
+                    </div>
+                    <div class="star-item">
+                        <label for="estrela3">&star;&star;&star;</label>
+                        <input type="radio" id="estrela3" name="classificacao" value="3" required>
+                    </div>
+                    <div class="star-item">
+                        <label for="estrela4">&star;&star;&star;&star;</label>
+                        <input type="radio" id="estrela4" name="classificacao" value="4" required>
+                    </div>
+                    <div class="star-item">
+                        <label for="estrela5">&star;&star;&star;&star;&star;</label>
+                        <input type="radio" id="estrela5" name="classificacao" value="5" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Data de Instalação -->
+            <div class="form-group">
+                <label for="dataInstalacao">Data de Instalação <span class="req">*</span></label>
+                <input type="date" id="dataInstalacao" name="dataInstalacao" required>
+            </div>
+
+            <!-- Recursos Úteis -->
+            <fieldset class="form-group checkbox-group">
+                <legend>Quais recursos você achou úteis no produto? <span class="hint">(Marque todos que se aplicam)</span></legend>
+                <label for="recursoDurabilidade" class="check-label">
+                    <input type="checkbox" id="recursoDurabilidade" name="recursos" value="durabilidade">
+                    Durabilidade
+                </label>
+                <label for="recursoFacilidade" class="check-label">
+                    <input type="checkbox" id="recursoFacilidade" name="recursos" value="facilidade">
+                    Facilidade de Uso
+                </label>
+                <label for="recursoDesempenho" class="check-label">
+                    <input type="checkbox" id="recursoDesempenho" name="recursos" value="desempenho">
+                    Desempenho
+                </label>
+                <label for="recursoDesign" class="check-label">
+                    <input type="checkbox" id="recursoDesign" name="recursos" value="design">
+                    Design
+                </label>
+            </fieldset>
+
+            <!-- Avaliação Escrita -->
+            <div class="form-group">
+                <label for="avaliacaoEscrita">Avaliação Escrita <span class="optional">(Opcional)</span></label>
+                <textarea id="avaliacaoEscrita" name="avaliacaoEscrita" rows="4"></textarea>
+            </div>
+
+            <!-- Nome de Usuário -->
+            <div class="form-group">
+                <label for="nomeUsuario">Seu Nome <span class="optional">(Opcional)</span></label>
+                <input type="text" id="nomeUsuario" name="nomeUsuario">
+            </div>
+
+            <!-- Botão de Envio -->
+            <div class="form-group">
+                <input type="submit" value="Publicar Avaliação" class="submit-btn">
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Artur Cesar de França | Brasil</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

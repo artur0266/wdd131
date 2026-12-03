@@ -1,0 +1,220 @@
+:root {
+    --primary-color: #2b092b;
+    --secondary-color: #d8d1d8;
+    --bg-page: #f4f4f6;
+    --text-dark: #1a1a1a;
+    --text-light: #ffffff;
+    --accent-blue: #1e40af;
+    --border-color: #9ca3af;
+    --btn-bg: #e5e7eb;
+    --btn-hover: #d1d5db;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-dark);
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header, main, footer {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 1.25rem 1rem;
+    margin-top: 1rem;
+    border-radius: 6px 6px 0 0;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+main {
+    background-color: var(--secondary-color);
+    padding: 1.25rem;
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+    border: none;
+}
+
+label, legend {
+    display: block;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+    color: var(--text-dark);
+}
+
+.req {
+    color: #991b1b;
+}
+
+.hint {
+    display: block;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 0.85rem;
+}
+
+.optional {
+    color: var(--accent-blue);
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 0.65rem;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: var(--text-dark);
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 1px;
+}
+
+/* Estrelas */
+.stars-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding-top: 0.25rem;
+}
+
+.star-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.star-item label {
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-bottom: 0.25rem;
+    letter-spacing: 1px;
+}
+
+.star-item input[type="radio"] {
+    width: 1.25rem;
+    height: 1.25rem;
+    cursor: pointer;
+    accent-color: var(--primary-color);
+}
+
+/* Checkboxes */
+.check-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+.check-label input[type="checkbox"] {
+    width: 1.2rem;
+    height: 1.2rem;
+    cursor: pointer;
+    accent-color: var(--primary-color);
+}
+
+/* Botão de envio */
+.submit-btn {
+    width: 100%;
+    padding: 0.85rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    background-color: var(--btn-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: var(--btn-hover);
+}
+
+/* Página de Confirmação */
+.confirmation-card {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.confirmation-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.counter-box {
+    margin: 1.25rem 0;
+    padding: 0.75rem;
+    background-color: var(--bg-page);
+    border-left: 4px solid var(--primary-color);
+    font-size: 1.05rem;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.65rem 1.25rem;
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.back-link:hover {
+    opacity: 0.9;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0 0 6px 6px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0.2rem 0;
+}
