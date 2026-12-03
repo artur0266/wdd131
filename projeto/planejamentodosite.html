@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planejamento do Site — DevSetup Brasil</title>
+  <link rel="stylesheet" href="planejamento.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Planejamento do Site: DevSetup Brasil</h1>
+      <p>Documento de planejamento inicial (Semana 5) para o projeto de desenvolvimento web.</p>
+    </header>
+
+    <main>
+      <section id="nome-site">
+        <h2>1. Nome do Site</h2>
+        <p><strong>DevSetup Brasil</strong> (sugestão de domínio: <code>devsetupbrasil.com.br</code>)</p>
+        <p>
+          Escolhi esse nome porque ele comunica de forma direta o foco do projeto em português:
+          montagem, periféricos e ergonomia de estações de trabalho voltadas para estudantes e
+          desenvolvedores no Brasil.
+        </p>
+      </section>
+
+      <section id="finalidade-site">
+        <h2>2. Finalidade do Site</h2>
+        <p>
+          O site tem como finalidade oferecer um guia informativo e interativo para ajudar
+          programadores e estudantes de tecnologia a montarem um setup confortável, funcional e
+          ergonômico. Ele reunirá orientações básicas de ergonomia, um catálogo filtrável de
+          equipamentos (como teclados, mouses, monitores e cadeiras) com lista salva no navegador
+          via <code>localStorage</code>, além de dicas de manutenção e um formulário de contato e
+          sugestões.
+        </p>
+      </section>
+
+      <section id="cenarios">
+        <h2>3. Cenários do Público-Alvo</h2>
+        <p>Perguntas que representam necessidades reais de visitantes do DevSetup Brasil:</p>
+        <ul>
+          <li>
+            <strong>Cenário 1:</strong> "Estou passando muitas horas programando e sinto desconforto no
+            pulso e nas costas — quais ajustes de ergonomia e periféricos devo priorizar primeiro?"
+          </li>
+          <li>
+            <strong>Cenário 2:</strong> "Como posso filtrar equipamentos por categoria ou faixa de preço e
+            guardar os itens que quero pesquisar depois sem perder minha lista?"
+          </li>
+          <li>
+            <strong>Cenário 3:</strong> "Onde posso enviar uma sugestão de equipamento com bom
+            custo-benefício ou tirar dúvidas sobre o conteúdo do site?"
+          </li>
+        </ul>
+      </section>
+
+      <section id="esquema-cores">
+        <h2>4. Esquema de Cores</h2>
+        <p>
+          A paleta combina tons neutros claros para leitura prolongada com azul-marinho e azul-ciano
+          para transmitir clareza técnica e bom contraste.
+        </p>
+        <ul>
+          <li><strong>Azul-marinho profundo (<code>#0f172a</code>):</strong> Cabeçalho, títulos principais e textos de destaque.</li>
+          <li><strong>Azul-ciano (<code>#0284c7</code>):</strong> Bordas de destaque de seção, links e elementos de foco/interação.</li>
+          <li><strong>Cinza-claro azulado (<code>#f4f7fb</code>):</strong> Fundo geral da página para reduzir fadiga visual.</li>
+          <li><strong>Branco (<code>#ffffff</code>) e grafite (<code>#1e293b</code>):</strong> Fundo dos blocos de conteúdo e texto corrido, garantindo alto contraste.</li>
+        </ul>
+        <div class="amostra-cores">
+          <div class="swatch">
+            <div class="swatch-box" style="background-color: #0f172a;"></div>
+            <strong>#0f172a</strong> — Títulos e cabeçalho
+          </div>
+          <div class="swatch">
+            <div class="swatch-box" style="background-color: #0284c7;"></div>
+            <strong>#0284c7</strong> — Destaques e acentos
+          </div>
+          <div class="swatch">
+            <div class="swatch-box" style="background-color: #f4f7fb;"></div>
+            <strong>#f4f7fb</strong> — Fundo da página
+          </div>
+          <div class="swatch">
+            <div class="swatch-box" style="background-color: #ffffff;"></div>
+            <strong>#ffffff</strong> — Cartões/seções
+          </div>
+        </div>
+      </section>
+
+      <section id="tipografia">
+        <h2>5. Tipografia</h2>
+        <p>Serão utilizadas duas famílias tipográficas principais para separar títulos de leitura contínua:</p>
+        <ul>
+          <li>
+            <strong>Títulos e cabeçalhos (<code>"Segoe UI", Tahoma, Geneva, Verdana, sans-serif</code>):</strong>
+            Usada em <code>h1</code>, <code>h2</code>, <code>h3</code> e rótulos de interface para dar peso e hierarquia visual.
+          </li>
+          <li>
+            <strong>Corpo de texto e listas (<code>Arial, Helvetica, sans-serif</code>):</strong>
+            Usada em parágrafos e listas pela boa legibilidade em telas variadas.
+          </li>
+        </ul>
+      </section>
+
+      <section id="wireframe">
+        <h2>6. Wireframe da Página Inicial</h2>
+        <p>Esboço estrutural da página inicial (<code>index.html</code>) para visualização móvel e desktop:</p>
+
+        <div class="wireframes">
+          <div class="wireframe-box">
+            <h3>Visualização Móvel</h3>
+            <div class="wf-bloco">Logo + Menu Hambúrguer</div>
+            <div class="wf-bloco">Banner: Ergonomia e Setup Dev</div>
+            <div class="wf-bloco">Dica de Ergonomia 1</div>
+            <div class="wf-bloco">Dica de Ergonomia 2</div>
+            <div class="wf-bloco">Acesso Rápido ao Catálogo</div>
+            <div class="wf-bloco">Rodapé + Link Referências</div>
+          </div>
+
+          <div class="wireframe-box">
+            <h3>Visualização Desktop</h3>
+            <div class="wf-bloco">Logo + Navegação (Início | Catálogo | Contato)</div>
+            <div class="wf-bloco">Hero / Destaque: Guia de Setup e Ergonomia</div>
+            <div class="wf-grid-desktop">
+              <div class="wf-bloco">Postura e Monitor</div>
+              <div class="wf-bloco">Teclado e Mouse</div>
+              <div class="wf-bloco">Iluminação do Espaço</div>
+            </div>
+            <div class="wf-bloco">Resumo do Catálogo e Lista Salva</div>
+            <div class="wf-bloco">Rodapé + Link para Página de Referências</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>DevSetup Brasil</strong> — Planejamento da Semana 5. Lembre-se de validar HTML/CSS e rodar o Lighthouse antes do commit.</p>
+    </footer>
+  </div>
+</body>
+</html>

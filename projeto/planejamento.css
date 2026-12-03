@@ -1,0 +1,148 @@
+:root {
+  --cor-fundo: #f4f7fb;
+  --cor-superficie: #ffffff;
+  --cor-primaria: #0f172a;
+  --cor-destaque: #0284c7;
+  --cor-texto: #1e293b;
+  --cor-borda: #cbd5e1;
+  --fonte-titulo: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --fonte-corpo: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: var(--fonte-corpo);
+  line-height: 1.6;
+  padding: 1.5rem;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+header,
+section,
+footer {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+header {
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  border-color: var(--cor-primaria);
+}
+
+header p {
+  color: #e2e8f0;
+  margin-top: 0.5rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-primaria);
+  margin-bottom: 0.75rem;
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 1.8rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  border-left: 4px solid var(--cor-destaque);
+  padding-left: 0.75rem;
+}
+
+h3 {
+  font-size: 1.05rem;
+  margin-top: 1rem;
+}
+
+p,
+ul {
+  margin-bottom: 0.75rem;
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+.amostra-cores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.swatch {
+  border: 1px solid var(--cor-borda);
+  border-radius: 6px;
+  padding: 0.75rem;
+}
+
+.swatch-box {
+  height: 36px;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.wireframes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+  .wireframes {
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+  }
+}
+
+.wireframe-box {
+  border: 2px dashed var(--cor-destaque);
+  background-color: #f8fafc;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.wf-bloco {
+  background-color: #e2e8f0;
+  border: 1px solid #94a3b8;
+  color: var(--cor-primaria);
+  font-family: var(--fonte-titulo);
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 0.75rem;
+  margin-bottom: 0.6rem;
+  border-radius: 4px;
+}
+
+.wf-grid-desktop {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+footer {
+  font-size: 0.9rem;
+  color: var(--cor-texto);
+}
