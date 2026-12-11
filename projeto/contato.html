@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dicas de manutenção do setup e formulário para enviar sugestões ou dúvidas.">
+  <title>Dicas e Contato — DevSetup Brasil</title>
+  <link rel="stylesheet" href="estilos/site.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <div class="topo-conteudo">
+        <a class="marca" href="index.html">DevSetup Brasil</a>
+        <button id="btn-menu" class="btn-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">☰</button>
+        <nav id="menu-principal" class="navegacao" aria-label="Navegação principal">
+          <a href="index.html">Início</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a class="ativo" href="contato.html">Dicas e Contato</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Dicas de Manutenção e Contato</h1>
+
+    <section class="cartao" aria-labelledby="manutencao-titulo">
+      <h2 id="manutencao-titulo">Cuidados Simples Que Aumentam a Vida Útil</h2>
+      <p>
+        Limpa superfícies com pano de microfibra levemente humedecido (sem excesso de líquido),
+        evita apoiar bebidas próximas a teclados e revê periodicamente a altura do assento e do ecrã.
+      </p>
+    </section>
+
+    <section class="formulario-box" aria-labelledby="form-titulo">
+      <h2 id="form-titulo">Enviar Sugestão de Equipamento ou Mensagem</h2>
+      <form id="form-contato" novalidate>
+        <div class="campo">
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" required placeholder="Ex.: Artur Silva">
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required placeholder="exemplo@dominio.com">
+        </div>
+
+        <div class="campo">
+          <label for="assunto">Assunto</label>
+          <select id="assunto" name="assunto">
+            <option value="Sugestão de equipamento">Sugestão de equipamento</option>
+            <option value="Dúvida sobre ergonomia">Dúvida sobre ergonomia</option>
+            <option value="Feedback sobre o site">Feedback sobre o site</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Escreve a tua sugestão ou dúvida..."></textarea>
+        </div>
+
+        <button class="btn" type="submit">Enviar Mensagem</button>
+      </form>
+
+      <div id="retorno-formulario" class="mensagem-feedback" hidden></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p>DevSetup Brasil — Projeto de Desenvolvimento Web.</p>
+      <p><a href="referencias.html">Referências e Créditos</a></p>
+    </div>
+  </footer>
+</body>
+</html>

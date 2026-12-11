@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo filtrável de periféricos, monitores e ergonomia com lista salva no navegador.">
+  <title>Catálogo — DevSetup Brasil</title>
+  <link rel="stylesheet" href="estilos/site.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <div class="topo-conteudo">
+        <a class="marca" href="index.html">DevSetup Brasil</a>
+        <button id="btn-menu" class="btn-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">☰</button>
+        <nav id="menu-principal" class="navegacao" aria-label="Navegação principal">
+          <a href="index.html">Início</a>
+          <a class="ativo" href="catalogo.html">Catálogo</a>
+          <a href="contato.html">Dicas e Contato</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Catálogo de Equipamentos</h1>
+    <p>Filtra por categoria e orçamento máximo, e guarda os itens de interesse na tua lista local.</p>
+
+    <section class="painel-filtros" aria-label="Filtros do catálogo">
+      <div class="filtros-grid">
+        <div class="campo">
+          <label for="filtro-categoria">Categoria</label>
+          <select id="filtro-categoria">
+            <option value="todas">Todas as categorias</option>
+            <option value="teclado">Teclados</option>
+            <option value="mouse">Mouses</option>
+            <option value="monitor">Monitores</option>
+            <option value="cadeira">Cadeiras</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="filtro-preco">Preço máximo (R$)</label>
+          <input id="filtro-preco" type="number" min="50" max="5000" step="50" value="2500">
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="lista-equipamentos-titulo">
+      <h2 id="lista-equipamentos-titulo">Equipamentos Disponíveis</h2>
+      <div id="grade-produtos" class="grade"></div>
+    </section>
+
+    <section class="cartao" aria-labelledby="minha-lista-titulo">
+      <h2 id="minha-lista-titulo">Minha Lista Salva (localStorage)</h2>
+      <div id="lista-salvos"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p>DevSetup Brasil — Projeto de Desenvolvimento Web.</p>
+      <p><a href="referencias.html">Referências e Créditos</a></p>
+    </div>
+  </footer>
+</body>
+</html>

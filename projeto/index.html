@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guia de ergonomia, periféricos e organização de setup para programadores e estudantes.">
+  <title>Início — DevSetup Brasil</title>
+  <link rel="stylesheet" href="estilos/site.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <div class="topo-conteudo">
+        <a class="marca" href="index.html">DevSetup Brasil</a>
+        <button id="btn-menu" class="btn-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">☰</button>
+        <nav id="menu-principal" class="navegacao" aria-label="Navegação principal">
+          <a class="ativo" href="index.html">Início</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="contato.html">Dicas e Contato</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Ergonomia e Produtividade para Quem Programa</h1>
+      <p>
+        Passar horas em frente ao código exige conforto postural, boa iluminação e escolhas
+        técnicas alinhadas ao teu dia a dia. Explora os fundamentos abaixo e monta a tua lista
+        de equipamentos no catálogo.
+      </p>
+      <a class="btn" href="catalogo.html">Explorar Catálogo</a>
+    </section>
+
+    <section aria-labelledby="fundamentos-titulo">
+      <h2 id="fundamentos-titulo">Pilares de Um Bom Setup</h2>
+      <div class="grade">
+        <article class="cartao">
+          <img src="imagens/monitor.webp" alt="Monitor ajustado na altura dos olhos em mesa de trabalho" loading="lazy" width="400" height="180">
+          <h3>Postura e Altura do Monitor</h3>
+          <p>Mantém a borda superior do monitor próxima à linha dos olhos e os pés apoiados com firmeza no chão.</p>
+        </article>
+
+        <article class="cartao">
+          <img src="imagens/teclado.webp" alt="Teclado compacto sobre mesa organizada para digitação" loading="lazy" width="400" height="180">
+          <h3>Teclado e Alinhamento dos Pulsos</h3>
+          <p>Posiciona teclado e mouse à altura dos cotovelos, evitando flexão excessiva dos punhos durante longas sessões.</p>
+        </article>
+
+        <article class="cartao">
+          <img src="imagens/cadeira.webp" alt="Cadeira ergonómica com apoio lombar ajustável" loading="lazy" width="400" height="180">
+          <h3>Iluminação e Pausas Ativas</h3>
+          <p>Evita reflexos diretos na tela e faz pausas curtas a cada hora para alongar e descansar a visão.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cartao" aria-labelledby="resumo-lista-titulo">
+      <h2 id="resumo-lista-titulo">Resumo da Tua Lista Salva</h2>
+      <p id="resumo-salvos">A carregar itens guardados no navegador...</p>
+      <a class="btn btn-secundario" href="catalogo.html">Gerir Lista no Catálogo</a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p>DevSetup Brasil — Projeto de Desenvolvimento Web.</p>
+      <p><a href="referencias.html">Referências e Créditos</a></p>
+    </div>
+  </footer>
+</body>
+</html>
